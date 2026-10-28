@@ -86,6 +86,13 @@ ORDER BY id
 LIMIT 20 OFFSET 40;
 ```
 
+手工整理分区
+```
+ALTER TABLE market_data.md_stock_1m_kline APPLY DELETED MASK IN PARTITION ID '202609' SETTINGS mutations_sync = 1;
+
+OPTIMIZE TABLE market_data.md_stock_1m_kline PARTITION 202609 FINAL;
+```
+
 
 
 
