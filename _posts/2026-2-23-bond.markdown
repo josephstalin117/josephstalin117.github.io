@@ -1,8 +1,11 @@
 ---
 layout: post
-title:  "国债入门"
+title: "国债入门：如何读懂收益率曲线与期限利差"
 date:   2026-2-23 20:35:35 +0800
-categories: command
+categories: research
+tags: [国债, 利率]
+description: "结合不同期限的国债收益率与四组常用利差，分析政策预期、增长和通胀如何反映在曲线上。"
+featured: true
 ---
 
 ## 导语

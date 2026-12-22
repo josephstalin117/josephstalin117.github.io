@@ -2,7 +2,9 @@
 layout: post
 title:  "评估分类模型的指标"
 date:   2023-9-17 20:35:35 +0800
-categories: command
+categories: technology
+tags: [机器学习, 统计]
+description: "梳理分类模型的评估指标及其计算方式。"
 ---
 
 <head>

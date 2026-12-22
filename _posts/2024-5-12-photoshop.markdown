@@ -2,7 +2,9 @@
 layout: post
 title:  "photoshop"
 date:   2024-3-8 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Photoshop, 图像处理]
+description: "Photoshop 选区取消与变换操作快捷键。"
 ---
 
 # 快捷键

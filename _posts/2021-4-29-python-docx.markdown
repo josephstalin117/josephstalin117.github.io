@@ -2,7 +2,9 @@
 layout: post
 title:  "python-docx"
 date:   2021-4-29 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Word]
+description: "使用 Python 转换 Word 文件并处理 DOCX 文档。"
 ---
 
 #### doc2docx

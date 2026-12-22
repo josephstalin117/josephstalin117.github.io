@@ -2,7 +2,9 @@
 layout: post
 title:  "为何不敢重仓"
 date:   2026-6-15 20:35:35 +0800
-categories: command
+categories: research
+tags: [仓位管理, 交易心理]
+description: "从价格突破与对手盘行为讨论重仓决策中的不确定性。"
 ---
 
 这条回答略微超过我应该分享的分寸边界，好好看，好好学，少亏点，多赚点

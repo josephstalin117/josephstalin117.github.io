@@ -1,0 +1,28 @@
+---
+layout: default
+title: 文章归档
+description: 按研究、技术和随笔浏览 Joseph Lin 的全部文章，各栏目按发布时间倒序排列。
+permalink: /archive/
+---
+<header class="page-top">
+  <h1>文章归档</h1>
+  <div class="links">
+    {% for group in site.sections %}
+      <a href="#{{ group }}">{{ group | capitalize }} ({{ site.categories[group] | size }})</a>
+    {% endfor %}
+  </div>
+</header>
+{% for group in site.sections %}
+  <section id="{{ group }}" class="collection">
+    <div class="heading"><h2>{{ group | capitalize }}</h2><a href="#main">回到顶部 ↑</a></div>
+    <ul class="rows">
+      {% for post in site.categories[group] %}
+        <li data-summary="{{ post.description | escape }}" data-group="{{ group }}">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+          <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+          <span class="kind">{{ post.tags | join: ' · ' | escape }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

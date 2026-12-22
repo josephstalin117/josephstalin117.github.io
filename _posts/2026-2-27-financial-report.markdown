@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "财报"
+title: "从煤化工产业链到上市公司公告分析"
 date:   2026-2-27 20:35:35 +0800
-categories: command
+categories: research
+tags: [财务, 行业研究]
+description: "以煤化工产业链和上市公司公告为例，梳理成本、事件原因与潜在影响。"
 ---
 
 # 什么是煤化工？有哪些好的a股投资机会？为什么？

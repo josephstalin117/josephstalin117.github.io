@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "airflow"
+title: "Airflow 调度与 DAG 调试命令"
 date:   2025-9-21 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Airflow, 数据工程]
+description: "从安装、初始化数据库到启动调度器，整理 DAG 测试、手动触发与故障检查命令。"
 ---
 
 安装Airflow

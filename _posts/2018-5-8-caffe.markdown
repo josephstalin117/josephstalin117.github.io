@@ -2,7 +2,9 @@
 layout: post
 title:  "caffe"
 date:   2018-5-8 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Caffe, 深度学习]
+description: "使用 Caffe 命令行启动神经网络训练。"
 ---
 
 训练网络

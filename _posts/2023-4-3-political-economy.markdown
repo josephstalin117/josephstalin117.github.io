@@ -2,7 +2,9 @@
 layout: post
 title:  "政经全息图：百年逻辑"
 date:   2023-4-3 20:35:35 +0800
-categories: command
+categories: essays
+tags: [政治, 经济]
+description: "王海滨从菲律宾选举谈政治与经济的历史联系。"
 ---
 
 作者：王海滨

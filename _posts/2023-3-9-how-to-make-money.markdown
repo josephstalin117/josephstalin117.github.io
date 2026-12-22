@@ -2,7 +2,9 @@
 layout: post
 title:  "如何容易赚钱"
 date:   2023-3-9 20:35:35 +0800
-categories: command
+categories: essays
+tags: [职业, 收入]
+description: "周召从河边施工见闻谈劳动收入和经营收益之间的差别。"
 ---
 
 作者：周召

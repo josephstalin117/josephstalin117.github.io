@@ -2,7 +2,9 @@
 layout: post
 title:  "[转]论奇观"
 date:   2018-11-19 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [学习, 转载]
+description: "曾勃从人们对奇观的向往谈毅力与行动。"
 ---
 
 作者：曾勃

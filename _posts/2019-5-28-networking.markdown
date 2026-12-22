@@ -2,7 +2,9 @@
 layout: post
 title:  networking
 date:   2019-5-28 20:35:35 +0800
-categories: command
+categories: technology
+tags: [网络, Linux]
+description: "局域网设备与网络连接管理工具笔记。"
 ---
 
 nmap

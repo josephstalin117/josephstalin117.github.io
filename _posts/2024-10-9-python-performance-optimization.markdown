@@ -1,8 +1,11 @@
 ---
 layout: post
-title:  "python性能优化"
+title: "Python 性能优化：降低 pandas 的内存占用"
 date:   2024-10-9 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Pandas]
+description: "用 18 万条模拟数据比较 DataFrame 内存占用，检查字段类型并测试转换效果。"
+featured: true
 ---
 
 # 生成18万条随机数据

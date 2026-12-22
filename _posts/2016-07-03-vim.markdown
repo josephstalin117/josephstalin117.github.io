@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "vim"
+title: "Vim 常用编辑命令"
 date:   2016-07-03 16:35:35 +0800
-categories: command
+categories: technology
+tags: [Vim, 编辑器]
+description: "按光标移动、文本编辑与查找替换整理 Vim 快捷键。"
 ---
 
 # 基础操作

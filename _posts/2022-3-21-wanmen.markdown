@@ -2,7 +2,9 @@
 layout: post
 title:  "论万门大学"
 date:   2022-3-21 20:35:35 +0800
-categories: command
+categories: essays
+tags: [教育, 互联网]
+description: "曾博回顾万门大学与在线教育的发展。"
 ---
 
 作者：曾博

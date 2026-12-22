@@ -2,7 +2,9 @@
 layout: post
 title:  "假爱国"
 date:   2022-8-23 20:35:35 +0800
-categories: command
+categories: essays
+tags: [社会, 政治]
+description: "矢口讨论爱国主义表达、社会意识与阶级观念。"
 ---
 
 作者：矢口

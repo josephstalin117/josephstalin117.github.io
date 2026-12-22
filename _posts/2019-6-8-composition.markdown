@@ -2,7 +2,9 @@
 layout: post
 title:  "论语文作文"
 date:   2019-06-08 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [教育, 写作]
+description: "钟晓迪从历年高考题讨论语文作文的训练与评价。"
 ---
 
 作者：钟晓迪

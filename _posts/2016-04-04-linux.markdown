@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "linux"
+title: "Linux 常用命令与系统管理"
 date:   2016-04-04 21:35:35 +0800
-categories: command
+categories: technology
+tags: [Linux, 运维]
+description: "Linux 命令速查，涵盖系统信息、用户权限、进程与文件管理。"
 ---
 
 # linux属性

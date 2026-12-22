@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "nginx"
+title: "Nginx 配置与服务管理"
 date:   2016-07-03 21:35:35 +0800
-categories: command
+categories: technology
+tags: [Nginx, 运维]
+description: "检查 Nginx 配置、管理服务并查阅常用配置片段。"
 ---
 
 #### nginx命令

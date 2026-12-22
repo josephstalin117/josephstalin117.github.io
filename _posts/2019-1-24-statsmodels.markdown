@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  statsmodels
+title: "statsmodels 时间序列预测"
 date:   2019-1-24 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, 时间序列]
+description: "使用 statsmodels 建立 ARIMA 时间序列预测模型的代码片段。"
 ---
 
 时间序列预测

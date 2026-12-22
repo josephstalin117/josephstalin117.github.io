@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "python"
+title: "Python 常用语法与代码片段"
 date:   2017-08-10 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, 编程]
+description: "Python 语法与常用代码片段，涵盖字符编码、列表、输入处理和模块导入。"
 ---
 
 

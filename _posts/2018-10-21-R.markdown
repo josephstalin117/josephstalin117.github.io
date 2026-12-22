@@ -2,7 +2,9 @@
 layout: post
 title:  "R"
 date:   2018-10-21 20:35:35 +0800
-categories: command
+categories: technology
+tags: [R, Jupyter]
+description: "在 Jupyter Notebook 中安装 R 内核并运行常用命令。"
 ---
 
 jupyter notebook 安装 R

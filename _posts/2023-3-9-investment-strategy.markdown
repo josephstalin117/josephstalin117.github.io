@@ -2,7 +2,9 @@
 layout: post
 title:  "投资策略"
 date:   2023-3-9 20:35:35 +0800
-categories: command
+categories: research
+tags: [交易策略, 均线]
+description: "布衣书生讨论如何借助均线制定投资计划。"
 ---
 
 作者：布衣书生

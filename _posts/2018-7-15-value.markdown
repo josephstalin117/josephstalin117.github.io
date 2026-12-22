@@ -2,7 +2,9 @@
 layout: post
 title:  "价值观的重塑"
 date:   2018-7-15 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [社会, 思考]
+description: "钟晓迪从社交媒体上的群体冲突谈价值观的变化。"
 ---
 
 作者：钟晓迪  

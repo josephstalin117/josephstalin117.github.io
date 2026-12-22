@@ -1,20 +1,12 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang | escape }}">
   {% include head.html %}
-
   <body>
-
+    <a class="skip" href="#main">跳至正文</a>
     {% include header.html %}
-
-    <div class="page-content">
-      <div class="wrapper">
-        {{ content }}
-      </div>
-    </div>
-
+    <main id="main" class="wrap">{{ content }}</main>
     {% include footer.html %}
-	{% include analytics.html %}
+    {% include search.html %}
+    {% include analytics.html %}
   </body>
-
 </html>

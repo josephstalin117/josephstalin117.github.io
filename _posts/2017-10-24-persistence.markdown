@@ -2,7 +2,9 @@
 layout: post
 title:  "论坚持"
 date:   2017-10-24 20:35:35 +0800
-categories: poetry
+categories: essays
+tags: [学习, 思考]
+description: "曾勃讨论坚持、想象中的目标与现实行动之间的关系。"
 ---
 
 作者：曾勃

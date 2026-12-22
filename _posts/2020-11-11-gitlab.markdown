@@ -2,7 +2,9 @@
 layout: post
 title:  "gitlab"
 date:   2021-1-18 20:35:35 +0800
-categories: command
+categories: technology
+tags: [GitLab, 运维]
+description: "通过 gitlab-ctl 重新配置和管理 GitLab 服务。"
 ---
 
 基本命令

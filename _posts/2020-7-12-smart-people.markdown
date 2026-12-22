@@ -2,7 +2,9 @@
 layout: post
 title:  "聪明人和智者"
 date:   2020-07-12 20:35:35 +0800
-categories: command
+categories: essays
+tags: [思考, 成长]
+description: "佩子临讨论发现问题和解决问题这两种能力的差异。"
 ---
 
 作者：佩子临  

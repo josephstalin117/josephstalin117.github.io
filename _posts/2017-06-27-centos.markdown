@@ -2,7 +2,9 @@
 layout: post
 title:  "centos"
 date:   2017-06-27 20:35:35 +0800
-categories: command
+categories: technology
+tags: [CentOS, 网络]
+description: "记录 CentOS 的 DNS、路由表与网络配置命令。"
 ---
 
 网络配置

@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "mac"
+title: "macOS 终端操作笔记"
 date:   2016-06-03 20:35:35 +0800
-categories: command
+categories: technology
+tags: [macOS, 终端]
+description: "Mac 终端操作笔记，整理 scp 文件传输等常用命令。"
 ---
 
 scp命令

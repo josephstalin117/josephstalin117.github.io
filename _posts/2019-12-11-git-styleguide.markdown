@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "git分支命名约定"
+title: "Git 分支命名与约定式提交"
 date:   2019-12-11 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Git, 版本控制]
+description: "整理约定式提交格式与 Git 分支命名规则。"
 ---
 
 ## 概述

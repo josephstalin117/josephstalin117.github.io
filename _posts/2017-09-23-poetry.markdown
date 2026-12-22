@@ -2,7 +2,9 @@
 layout: post
 title:  "诗一首"
 date:   2017-09-23 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [诗歌, 生活]
+description: "一首写给爱人的短诗。"
 ---
 
 我最爱的宝宝，  

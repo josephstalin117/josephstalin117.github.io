@@ -2,7 +2,9 @@
 layout: post
 title:  "sqlite"
 date:   2022-5-8 20:35:35 +0800
-categories: command
+categories: technology
+tags: [SQLite, 数据库]
+description: "SQLite 数据库创建和基础操作速查。"
 ---
 
 数据库操作

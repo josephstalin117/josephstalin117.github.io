@@ -2,7 +2,9 @@
 layout: post
 title:  pytorch
 date:   2019-3-11 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, PyTorch]
+description: "验证 PyTorch 安装并查阅模型与张量操作示例。"
 ---
 
 验证安装

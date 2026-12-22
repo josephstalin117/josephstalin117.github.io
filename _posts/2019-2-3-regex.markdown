@@ -2,7 +2,9 @@
 layout: post
 title:  regex
 date:   2019-2-3 20:35:35 +0800
-categories: command
+categories: technology
+tags: [正则表达式, 编程]
+description: "正则表达式中非打印字符、空白符及常用匹配模式速查。"
 ---
 
 非打印字符

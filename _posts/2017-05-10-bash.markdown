@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "bash"
+title: "Bash 快捷键与脚本语法"
 date:   2017-05-10 16:35:35 +0800
-categories: command
+categories: technology
+tags: [Bash, 终端]
+description: "Bash 命令行快捷键与脚本语法速查。"
 ---
 
 # Basic moves

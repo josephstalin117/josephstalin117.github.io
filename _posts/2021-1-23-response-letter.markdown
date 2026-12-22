@@ -2,7 +2,9 @@
 layout: post
 title:  "Response to Reviewers"
 date:   2021-1-23 20:35:35 +0800
-categories: command
+categories: essays
+tags: [英语, 学术写作]
+description: "区分投稿信与审稿回复，整理英文审稿意见回复的写法。"
 ---
 
 给编辑的叫cover letter，不是Response Letter ，大致格式如下  

@@ -2,7 +2,9 @@
 layout: post
 title:  "偏财 or 正财"
 date:   2025-5-4 20:35:35 +0800
-categories: command
+categories: essays
+tags: [收入, 生活]
+description: "从时间和精力成本讨论不同收入来源的取舍。"
 ---
 
 

@@ -2,7 +2,9 @@
 layout: post
 title:  "MkDocs"
 date:   2025-12-24 20:35:35 +0800
-categories: command
+categories: technology
+tags: [MkDocs, 文档]
+description: "启动 MkDocs 本地服务并指定监听地址和端口。"
 ---
 
 # 启动服务

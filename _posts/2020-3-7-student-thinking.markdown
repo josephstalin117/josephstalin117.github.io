@@ -2,7 +2,9 @@
 layout: post
 title:  "学生思维"
 date:   2020-03-07 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [成长, 思考]
+description: "千叶讨论羞愧感、自我评价与学生思维的关系。"
 ---
 
 作者：千叶  

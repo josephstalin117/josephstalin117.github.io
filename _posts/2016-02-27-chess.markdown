@@ -2,7 +2,9 @@
 layout: post
 title:  "棋"
 date:   2016-02-27 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [象棋, 思考]
+description: "从象棋里的棋子、规则和局面变化谈选择。"
 ---
 
 你了解象棋吗？

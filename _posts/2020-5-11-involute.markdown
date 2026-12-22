@@ -2,7 +2,9 @@
 layout: post
 title:  "社会的内卷化该如何应对"
 date:   2020-05-11 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [社会, 职业]
+description: "佩子临讨论普通人在竞争加剧时如何选择行动方向。"
 ---
 
 作者：佩子临  

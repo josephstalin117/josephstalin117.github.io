@@ -2,7 +2,9 @@
 layout: post
 title:  "javascript"
 date:   2021-8-19 20:35:35 +0800
-categories: command
+categories: technology
+tags: [JavaScript, 前端]
+description: "JavaScript 正则分组、字符串操作与常用语法笔记。"
 ---
 
 正则分组

@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "宏观结构"
+title: "宏观分析中的一阶与二阶变量"
 date:   2026-2-10 20:35:35 +0800
-categories: command
+categories: research
+tags: [宏观, 流动性]
+description: "从资金成本、做市商能力与杠杆约束入手，区分影响价格发现和价格方向的因素。"
 ---
 
 宏观也好，宏观指标也好

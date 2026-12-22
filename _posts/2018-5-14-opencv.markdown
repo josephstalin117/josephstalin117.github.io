@@ -2,7 +2,9 @@
 layout: post
 title:  "opencv"
 date:   2018-5-14 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, OpenCV]
+description: "OpenCV 读入、显示与保存图像的基础示例。"
 ---
 
 基本用法

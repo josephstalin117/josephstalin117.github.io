@@ -2,7 +2,9 @@
 layout: post
 title:  "穿越回1993年在日本买房如何处理下跌风险?"
 date:   2023-2-2 20:35:35 +0800
-categories: command
+categories: research
+tags: [房地产, 风险管理]
+description: "王海滨以 1993 年日本买房为例，讨论房价下跌时的风险应对。"
 ---
 
 作者：王海滨

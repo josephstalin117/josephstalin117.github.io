@@ -2,7 +2,9 @@
 layout: post
 title:  "润躺卷韭"
 date:   2023-8-9 20:35:35 +0800
-categories: command
+categories: essays
+tags: [社会, 职业]
+description: "从家庭背景、技能与价值观的差异讨论人生选择。"
 ---
 
 

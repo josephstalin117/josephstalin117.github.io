@@ -2,7 +2,9 @@
 layout: post
 title:  "论美国进步主义缘何一败涂地及新右翼的崛起"
 date:   2025-8-23 20:35:35 +0800
-categories: command
+categories: essays
+tags: [政治, 美国]
+description: "从美国政治变化讨论进步主义与新右翼的演变。"
 ---
 
 作者：前低级经理X

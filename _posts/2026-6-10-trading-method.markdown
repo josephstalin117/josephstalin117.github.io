@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "Trading Method"
+title: "低位潜伏与趋势跟踪如何配合"
 date:   2026-6-10 20:35:35 +0800
-categories: command
+categories: research
+tags: [交易策略, 趋势跟踪]
+description: "讨论低位潜伏与趋势跟踪两套策略如何衔接入场、减仓和退出。"
 ---
 
 首先就是，能跑通一个策略，已经打败市场上80％的人了。

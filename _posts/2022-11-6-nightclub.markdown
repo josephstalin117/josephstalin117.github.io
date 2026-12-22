@@ -2,7 +2,9 @@
 layout: post
 title:  "夜店"
 date:   2022-11-6 20:35:35 +0800
-categories: command
+categories: essays
+tags: [生活, 社会]
+description: "周召从夜店体验谈社交场景与人际交往。"
 ---
 
 作者：周召

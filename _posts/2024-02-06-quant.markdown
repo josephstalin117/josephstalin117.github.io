@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "QUANT"
+title: "量化数据处理：滚动窗口、收益率与缺失值"
 date:   2024-02-06 20:35:35 +0800
-categories: command
+categories: research
+tags: [Python, 量化]
+description: "用 pandas 计算滚动窗口和收盘价收益率，检查缺失值并整理时间序列。"
 ---
 
 滑动窗口rolling

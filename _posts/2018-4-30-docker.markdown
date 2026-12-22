@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "docker"
+title: "Docker 镜像与容器管理"
 date:   2018-4-30 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Docker, 运维]
+description: "Docker 镜像构建、容器启动、端口映射与服务管理命令速查。"
 ---
 
 # docker基本操作

@@ -2,7 +2,9 @@
 layout: post
 title:  svn
 date:   2018-12-26 20:35:35 +0800
-categories: command
+categories: technology
+tags: [SVN, 版本控制]
+description: "记录 SVN 导入项目、提交代码等版本管理操作。"
 ---
 
 上传代码

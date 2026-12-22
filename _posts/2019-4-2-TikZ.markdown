@@ -2,7 +2,9 @@
 layout: post
 title:  TikZ
 date:   2019-4-2 20:35:35 +0800
-categories: command
+categories: technology
+tags: [TikZ, LaTeX]
+description: "用 TikZ 绘制坐标系、神经网络结构和模型示意图。"
 ---
 
 # 基础格式

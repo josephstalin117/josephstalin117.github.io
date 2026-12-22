@@ -2,7 +2,9 @@
 layout: post
 title:  "tensorflow"
 date:   2018-6-09 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, TensorFlow]
+description: "TensorFlow 环境测试与神经网络代码笔记。"
 ---
 
 测试tensorflow

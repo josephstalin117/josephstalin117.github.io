@@ -1,8 +1,11 @@
 ---
 layout: post
-title:  "微观结构"
+title: "A 股市场微观结构：订单撮合与足迹图"
 date:   2025-9-20 20:35:35 +0800
-categories: command
+categories: research
+tags: [订单流, 市场微观结构]
+description: "从沪深市场的集合竞价与连续竞价讲起，梳理委托单如何成交，以及如何读懂足迹图中的 Bid 与 Ask。"
+featured: true
 ---
 
 ## 沪深市场的价格撮合规则

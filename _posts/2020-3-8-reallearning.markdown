@@ -2,7 +2,9 @@
 layout: post
 title:  "真正的学习"
 date:   2020-03-08 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [学习, 教育]
+description: "千叶从一道数学题谈独立思考与学习的过程。"
 ---
 
 作者：千叶  

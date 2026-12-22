@@ -2,7 +2,9 @@
 layout: post
 title:  "[转]系统的差距"
 date:   2018-11-12 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [学习, 转载]
+description: "钟晓迪从多项技能的学习效率谈个人系统的差异。"
 ---
 
 作者：钟晓迪

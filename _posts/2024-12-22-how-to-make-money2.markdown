@@ -2,7 +2,9 @@
 layout: post
 title:  "如何利用自媒体赚钱"
 date:   2024-12-22 20:35:35 +0800
-categories: command
+categories: essays
+tags: [自媒体, 收入]
+description: "梳理内容平台积累受众、广告合作和商品销售的几种方式。"
 ---
 
 如何在自媒体赚钱：

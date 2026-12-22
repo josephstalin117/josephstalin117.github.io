@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  scipy
+title: "SciPy 稀疏矩阵与格式转换"
 date:   2019-3-28 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, SciPy]
+description: "SciPy 稀疏矩阵的构造及 CSR、COO 存储格式转换。"
 ---
 
 scipy.sparse的稀疏矩阵存储:  

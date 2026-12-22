@@ -2,7 +2,9 @@
 layout: post
 title:  "matlab"
 date:   2018-1-26 20:35:35 +0800
-categories: command
+categories: technology
+tags: [MATLAB, 矩阵]
+description: "MATLAB 矩阵维度、索引与数值计算操作笔记。"
 ---
 
 基本操作

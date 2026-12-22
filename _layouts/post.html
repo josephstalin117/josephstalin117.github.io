@@ -1,15 +1,41 @@
 ---
 layout: default
 ---
-<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
-
-  <header class="post-header">
-    <h1 class="post-title" itemprop="name headline">{{ page.title }}</h1>
-    <p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time>{% if page.author %} • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span itemprop="name">{{ page.author }}</span></span>{% endif %}</p>
+{% assign group = page.categories | first %}
+<article class="post" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="page-top">
+    <a class="label" href="{{ '/archive/' | relative_url }}#{{ group }}">{{ group | capitalize }}</a>
+    <h1 itemprop="headline">{{ page.title | escape }}</h1>
+    <div class="meta"><time itemprop="datePublished" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+      {% if page.author %}<span itemprop="author" itemscope itemtype="https://schema.org/Person"><span itemprop="name">{{ page.author | escape }}</span></span>{% endif %}
+      <span itemprop="keywords">{{ page.tags | join: ' · ' | escape }}</span>
+    </div>
+    {% if page.description %}<p itemprop="description">{{ page.description | escape }}</p>{% endif %}
   </header>
-
-  <div class="post-content" itemprop="articleBody">
-    {{ content }}
-  </div>
-
+  <div class="post-content" itemprop="articleBody">{{ content }}</div>
+  <aside aria-label="同类文章">
+    <div class="heading"><h2>同类文章</h2><a href="{{ '/archive/' | relative_url }}#{{ group }}">全部 {{ group | capitalize }} →</a></div>
+    <ul class="rows">
+      {% assign shown = 0 %}
+      {% for other in site.categories[group] %}
+        {% if other.url != page.url %}
+          {% assign common = false %}
+          {% for tag in page.tags %}
+            {% if other.tags contains tag %}{% assign common = true %}{% endif %}
+          {% endfor %}
+          {% if common %}
+            <li><a href="{{ other.url | relative_url }}">{{ other.title | escape }}</a></li>
+            {% assign shown = shown | plus: 1 %}
+          {% endif %}
+          {% if shown == 3 %}{% break %}{% endif %}
+        {% endif %}
+      {% endfor %}
+      {% if shown == 0 %}
+        {% for other in site.categories[group] limit:4 %}
+          {% unless other.url == page.url %}<li><a href="{{ other.url | relative_url }}">{{ other.title | escape }}</a></li>{% assign shown = shown | plus: 1 %}{% endunless %}
+          {% if shown == 3 %}{% break %}{% endif %}
+        {% endfor %}
+      {% endif %}
+    </ul>
+  </aside>
 </article>

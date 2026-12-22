@@ -2,7 +2,9 @@
 layout: post
 title:  "plantuml"
 date:   2019-10-25 20:35:35 +0800
-categories: command
+categories: technology
+tags: [PlantUML, 制图]
+description: "配置 Graphviz 和 PlantUML 绘图环境。"
 ---
 
 配置

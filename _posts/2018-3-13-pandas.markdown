@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "pandas"
+title: "pandas 数据读取与 DataFrame 操作"
 date:   2018-3-13 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Pandas]
+description: "从读取 CSV 到筛选、合并和整理 DataFrame，按任务查找 pandas 示例。"
 ---
 
 ## 数据读取

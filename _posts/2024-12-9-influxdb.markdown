@@ -2,7 +2,9 @@
 layout: post
 title:  "influxdb"
 date:   2024-12-9 20:35:35 +0800
-categories: command
+categories: technology
+tags: [数据库, 时间序列]
+description: "按时间范围筛选数据库记录的查询片段。"
 ---
 
 # 查询数据

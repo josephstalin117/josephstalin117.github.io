@@ -2,7 +2,9 @@
 layout: post
 title:  "frp"
 date:   2021-5-29 20:35:35 +0800
-categories: command
+categories: technology
+tags: [frp, 网络]
+description: "frp 服务端与客户端配置项示例。"
 ---
 
 #### frps 配置

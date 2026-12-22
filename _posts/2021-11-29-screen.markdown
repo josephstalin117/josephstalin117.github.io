@@ -2,7 +2,9 @@
 layout: post
 title:  "screen"
 date:   2021-11-29 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Linux, 终端]
+description: "GNU Screen 会话分离、恢复与后台管理命令。"
 ---
 
 screen

@@ -2,7 +2,9 @@
 layout: post
 title:  "如何才能胜利？"
 date:   2024-3-8 20:35:35 +0800
-categories: command
+categories: essays
+tags: [历史, 政治]
+description: "从目标设定出发讨论如何界定战争中的胜利。"
 ---
 
 @AndrewLi

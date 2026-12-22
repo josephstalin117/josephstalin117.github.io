@@ -2,7 +2,9 @@
 layout: post
 title:  "评新编历史《海瑞罢官》"
 date:   2020-05-15 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [历史, 文学]
+description: "姚文元评论吴晗创作的历史剧《海瑞罢官》。"
 ---
 
 作者：姚文元  

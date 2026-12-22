@@ -2,7 +2,9 @@
 layout: post
 title:  "[转]两个方向"
 date:   2017-06-20 21:35:35 +0800
-categories: essay
+categories: essays
+tags: [职业, 转载]
+description: "钟晓迪讨论求稳与主动尝试两种选择的分歧。"
 ---
 
 作者：钟晓迪

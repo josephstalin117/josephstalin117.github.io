@@ -2,7 +2,9 @@
 layout: post
 title:  "论阶级跃迁"
 date:   2022-5-8 20:35:35 +0800
-categories: command
+categories: essays
+tags: [社会, 思考]
+description: "从向上流动的定义谈个人和家庭的阶层变化。"
 ---
 
 不是这么回事。  

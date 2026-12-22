@@ -2,7 +2,9 @@
 layout: post
 title:  "pt"
 date:   2022-3-14 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Linux, qBittorrent]
+description: "记录 qBittorrent 命令行客户端及相关配置。"
 ---
 
 pt软件

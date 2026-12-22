@@ -2,7 +2,9 @@
 layout: post
 title:  "sed"
 date:   2018-5-16 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Linux, sed]
+description: "用 sed 读取指定行或区间并处理文本。"
 ---
 
 读取某行

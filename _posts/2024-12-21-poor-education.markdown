@@ -2,7 +2,9 @@
 layout: post
 title:  "糟糕的教育"
 date:   2024-12-21 20:35:35 +0800
-categories: command
+categories: essays
+tags: [教育, 社会]
+description: "从沉没成本的角度讨论教育经历对个人选择的影响。"
 ---
 
 我们的教育体制是千古第一阳谋。

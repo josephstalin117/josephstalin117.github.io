@@ -2,7 +2,9 @@
 layout: post
 title:  "现代金融理论的核心：压榨未来"
 date:   2023-4-2 20:35:35 +0800
-categories: command
+categories: research
+tags: [宏观, 货币]
+description: "王海滨从通胀和通缩讨论现代金融中的时间与信用。"
 ---
 
 作者：王海滨

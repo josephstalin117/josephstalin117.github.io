@@ -2,7 +2,9 @@
 layout: post
 title:  "如何学会编程"
 date:   2018-12-17 20:35:35 +0800
-categories: essay
+categories: technology
+tags: [编程, 学习]
+description: "阿莱克西斯讨论如何从实际问题出发学习编程。"
 ---
 
 作者：阿莱克西斯

@@ -2,7 +2,9 @@
 layout: post
 title:  "latex"
 date:   2018-6-23 20:35:35 +0800
-categories: command
+categories: technology
+tags: [LaTeX, 排版]
+description: "LaTeX 公式、符号与表格排版示例。"
 ---
 <head>
     <script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>

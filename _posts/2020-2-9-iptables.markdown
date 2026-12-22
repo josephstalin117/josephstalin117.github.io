@@ -2,7 +2,9 @@
 layout: post
 title:  "iptables"
 date:   2020-02-09 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Linux, 网络]
+description: "梳理 iptables 的表、链及网络过滤规则。"
 ---
 
 #### 表(tables)

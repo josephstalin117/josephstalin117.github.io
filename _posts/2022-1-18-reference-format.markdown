@@ -2,7 +2,9 @@
 layout: post
 title:  "参考文献格式"
 date:   2022-1-18 20:35:35 +0800
-categories: command
+categories: essays
+tags: [论文, 学术写作]
+description: "学术论文参考文献的选择、引用和格式整理笔记。"
 ---
 
 * 引用的文献要求是近3-5年内的，过早发表的论文不能引用。如不能引用1997年、1964年发表的论文。

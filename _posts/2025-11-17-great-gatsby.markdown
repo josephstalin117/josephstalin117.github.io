@@ -2,7 +2,9 @@
 layout: post
 title:  "了不起的盖茨比"
 date:   2025-11-17 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [文学, 读书]
+description: "围绕《了不起的盖茨比》展开的读书随笔，谈人物、爱情与阶层。"
 ---
 
 「转发自豆瓣」

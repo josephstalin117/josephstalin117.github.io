@@ -2,7 +2,9 @@
 layout: post
 title:  "scrapy"
 date:   2022-5-4 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Scrapy]
+description: "初始化 Scrapy 项目与编写 Spider 的示例。"
 ---
 
 初始化

@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "git"
+title: "Git 常用命令与版本管理"
 date:   2016-06-03 16:35:35 +0800
-categories: command
+categories: technology
+tags: [Git, 版本控制]
+description: "从初始化仓库到提交、分支合并和版本回退，按操作查找 Git 命令。"
 ---
 
 

@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "accounting"
+title: "会计科目编码速查"
 date:   2022-4-6 20:35:35 +0800
-categories: command
+categories: research
+tags: [财务, 会计]
+description: "按科目编码查阅常见会计科目名称。"
 ---
 
 #### 科目编码

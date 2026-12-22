@@ -2,7 +2,9 @@
 layout: post
 title:  grub
 date:   2019-4-11 20:35:35 +0800
-categories: command
+categories: technology
+tags: [GRUB, Linux]
+description: "查看 GRUB 环境变量、启动路径与分区信息。"
 ---
 
 grub secure

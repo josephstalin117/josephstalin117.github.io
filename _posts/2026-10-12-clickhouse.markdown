@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "clickhouse"
+title: "ClickHouse 常用 SQL 与行情数据分区整理"
 date:   2026-10-12 20:35:35 +0800
-categories: command
+categories: technology
+tags: [ClickHouse, 数据库]
+description: "使用 SQL 查看表结构、创建 MergeTree 表、分页查询，并按月整理行情数据分区。"
 ---
 
 访问查询clickhouse

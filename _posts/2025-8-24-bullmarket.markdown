@@ -2,7 +2,9 @@
 layout: post
 title:  "牛市建仓入门"
 date:   2025-8-24 20:35:35 +0800
-categories: command
+categories: research
+tags: [交易策略, 仓位管理]
+description: "记录牛市回调时选择建仓时点的思路。"
 ---
 
 本文简要写一下牛市建仓的基本思路。以后详细补充。

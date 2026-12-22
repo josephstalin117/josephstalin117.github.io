@@ -1,21 +1,41 @@
 ---
 layout: default
 ---
-
-<div class="home">
-
-  <h1 class="page-heading">Posts</h1>
-
-  <ul class="post-list">
-    {% for post in site.posts %}
-      <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
-
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        </h2>
-      </li>
+<section class="intro">
+  <div>
+    <h1>{{ site.title }}</h1>
+    <p>记录量化交易、宏观金融与数据工程的研究和实践，<br>也写读书笔记与生活随想。</p>
+    <div class="links"><a href="{{ '/about/' | relative_url }}">关于我 ↗</a><a href="https://github.com/{{ site.github_username }}">GitHub ↗</a><a href="{{ '/feed.xml' | relative_url }}">RSS ↗</a></div>
+  </div>
+  <svg viewBox="0 0 320 178" aria-hidden="true" fill="none" stroke="currentColor">
+    {% for i in (0..26) %}
+      {% assign rise = i | times: 4 | plus: 15 %}
+      {% assign fall = 155 | minus: rise %}
+      <path d="M2 {{ fall }} C75 {{ fall }} 82 {{ rise }} 154 {{ rise }} S238 {{ fall }} 318 {{ fall }}" />
+    {% endfor %}
+  </svg>
+</section>
+<section aria-labelledby="selected">
+  <h2 id="selected" class="heading">精选文章</h2>
+  <div class="picks">
+    {% assign picks = site.posts | where: 'featured', true %}
+    {% for post in picks limit:5 %}
+      <article>
+        <span class="label">{{ post.tags | first | escape }}</span>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <p>{{ post.description | escape }}</p>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+<section aria-labelledby="latest">
+  <div class="heading"><h2 id="latest">最近更新</h2><a href="{{ '/archive/' | relative_url }}">全部文章 ({{ site.posts | size }}) →</a></div>
+  <ul class="rows">
+    {% for post in site.posts limit:10 %}
+      {% assign group = post.categories | first %}
+      <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+        <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+        <a class="kind" href="{{ '/archive/' | relative_url }}#{{ group }}">{{ group | capitalize }}</a></li>
     {% endfor %}
   </ul>
-
-  </div>
+</section>

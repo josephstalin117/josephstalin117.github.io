@@ -2,7 +2,9 @@
 layout: post
 title:  "markdown"
 date:   2018-9-18 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Markdown, 排版]
+description: "Markdown 图片引用与常用排版语法示例。"
 ---
 
 图片

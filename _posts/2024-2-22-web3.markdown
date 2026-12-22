@@ -2,7 +2,9 @@
 layout: post
 title:  "论为什么要去东南亚做WEB3"
 date:   2024-2-22 20:35:35 +0800
-categories: command
+categories: essays
+tags: [Web3, 经济]
+description: "从出口与区域经济的角度讨论东南亚 Web3 行业。"
 ---
 
 

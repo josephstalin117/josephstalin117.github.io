@@ -2,7 +2,9 @@
 layout: post
 title:  "不能谈茶"
 date:   2023-2-26 20:35:35 +0800
-categories: command
+categories: essays
+tags: [政治, 社会]
+description: "由日常话题引出对群众基础的讨论。"
 ---
 
 既然不能谈чай，那就谈点其他的。  

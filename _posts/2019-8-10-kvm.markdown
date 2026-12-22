@@ -2,7 +2,9 @@
 layout: post
 title:  "kvm"
 date:   2019-07-29 20:35:35 +0800
-categories: essay
+categories: technology
+tags: [KVM, Linux]
+description: "检查 CPU 虚拟化支持并配置 KVM 虚拟机。"
 ---
 
 检查环境

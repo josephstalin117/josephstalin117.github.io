@@ -2,7 +2,9 @@
 layout: post
 title:  "awk"
 date:   2019-11-11 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Linux, awk]
+description: "awk 的模式、动作、字段与文本筛选示例。"
 ---
 
 使用方法

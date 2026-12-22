@@ -1,0 +1,89 @@
+<dialog id="search" aria-labelledby="search-label">
+  <form method="dialog">
+    <label id="search-label" for="query">搜索文章</label>
+    <button type="submit" aria-label="关闭搜索">关闭</button>
+  </form>
+  <input id="query" type="search" autocomplete="off" placeholder="输入标题、标签或摘要关键词" autofocus>
+  <p role="status" aria-live="polite"></p>
+  <ul hidden></ul>
+  <a class="browse" href="{{ '/archive/' | relative_url }}">浏览全部文章 →</a>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('search');
+  if (!dialog.showModal) return;
+  const open = document.getElementById('open-search');
+  const query = dialog.querySelector('input');
+  const status = dialog.querySelector('[role=status]');
+  const results = dialog.querySelector('ul');
+  let posts;
+
+  // Reuse the static archive as the index. Fetch it once per page, only on demand.
+  async function loadPosts() {
+    let doc = document;
+    if (!doc.querySelector('.collection')) {
+      const response = await fetch(dialog.querySelector('.browse').href);
+      if (!response.ok) throw new Error('Archive unavailable');
+      // Parse in a template so third-party scripts and images stay inert.
+      const template = document.createElement('template');
+      template.innerHTML = await response.text();
+      doc = template.content;
+    }
+    const rows = Array.from(doc.querySelectorAll('.collection li[data-summary]'));
+    if (!rows.length) throw new Error('Empty archive');
+    return rows.map(row => {
+      const link = row.querySelector('a');
+      const title = link.textContent;
+      const text = [title, row.dataset.group, row.dataset.summary,
+        row.querySelector('.kind').textContent, link.getAttribute('href')].join(' ').toLowerCase();
+      return {title, text, href: link.getAttribute('href')};
+    });
+  }
+
+  function update() {
+    if (!posts) return;
+    const term = query.value.trim().toLowerCase();
+    const parts = term.split(/\s+/);
+    const matches = term ? posts.filter(p => parts.every(s => p.text.includes(s))) : [];
+    matches.sort((a,b) => Number(b.title.toLowerCase().includes(term)) - Number(a.title.toLowerCase().includes(term)));
+    status.textContent = !term ? '共 ' + posts.length + ' 篇，可用空格组合关键词' :
+      matches.length ? '找到 ' + matches.length + ' 篇文章' : '没有匹配的文章，试试其他关键词。';
+    results.replaceChildren();
+    results.hidden = !matches.length;
+    for (const post of matches) {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = post.href;
+      a.textContent = post.title;
+      li.append(a);
+      results.append(li);
+    }
+    results.scrollTop = 0;
+  }
+
+  open.hidden = false;
+  open.addEventListener('click', async () => {
+    dialog.showModal();
+    query.select();
+    if (!posts) {
+      status.textContent = '正在读取文章…';
+      try { posts = await loadPosts(); }
+      catch { status.textContent = '暂时无法读取文章，请浏览归档或重新打开搜索。'; return; }
+    }
+    update();
+  });
+  query.addEventListener('input', update);
+  query.addEventListener('keydown', e => {
+    if (e.isComposing) return;
+    if (e.key === 'Enter') results.querySelector('a')?.click();
+    if (e.key === 'ArrowDown') { e.preventDefault(); results.querySelector('a')?.focus(); }
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === '/' && !e.ctrlKey && !e.altKey && !e.metaKey && !dialog.open &&
+        !e.target.closest('input,textarea,select,[contenteditable]')) {
+      e.preventDefault();
+      open.click();
+    }
+  });
+})();
+</script>

@@ -2,7 +2,9 @@
 layout: post
 title:  "游戏的危害"
 date:   2020-05-01 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [游戏, 社会]
+description: "老岳讨论游戏的影响与网络讨论中的观点分歧。"
 ---
 
 作者：老岳  

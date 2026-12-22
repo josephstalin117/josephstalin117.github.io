@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "交易系统"
+title: "交易系统：从策略回测到实盘执行"
 date:   2026-8-9 20:35:35 +0800
-categories: command
+categories: research
+tags: [交易系统, 止损]
+description: "从静态回测到实时下单，梳理信号确认、执行偏差和止损规则之间的关系。"
 ---
 
 白起

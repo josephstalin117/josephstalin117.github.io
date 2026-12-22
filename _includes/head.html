@@ -5,10 +5,22 @@
   <meta name="google-site-verification" content="LDu0tYOMMj0AdHkkg0EZkvQXAsF83-gwjb4u5QlxxkY" />
   <script data-ad-client="ca-pub-7373295163784637" async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
 
-  <title>{% if page.title %}{{ page.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
-  <meta name="description" content="{% if page.excerpt %}{{ page.excerpt | strip_html | strip_newlines | truncate: 160 }}{% else %}{{ site.description }}{% endif %}">
-
-  <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
-  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}">
+  {% assign canonical = page.url | replace: 'index.html', '' | absolute_url %}
+  {% assign summary = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | strip | truncate: 160 %}
+  {% capture headline %}{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}{% if page.url == '/' %} · 量化交易、宏观金融与数据工程{% endif %}{% endcapture %}
+  <title>{{ headline | escape }}</title>
+  <meta name="description" content="{{ summary | escape }}">
+  <link rel="canonical" href="{{ canonical | escape }}">
+  <meta property="og:title" content="{{ headline | escape }}">
+  <meta property="og:description" content="{{ summary | escape }}">
+  <meta property="og:url" content="{{ canonical | escape }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  {% if page.layout == 'post' %}
+    <meta property="og:type" content="article">
+    <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+  {% else %}
+    <meta property="og:type" content="website">
+  {% endif %}
+  <link rel="stylesheet" href="{{ '/css/main.css' | relative_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | absolute_url }}">
 </head>

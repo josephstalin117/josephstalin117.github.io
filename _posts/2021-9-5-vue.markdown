@@ -2,7 +2,9 @@
 layout: post
 title:  "VUE"
 date:   2021-9-5 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Vue, 前端]
+description: "使用 Vue CLI 初始化项目与配置开发环境。"
 ---
 
 vue-cli

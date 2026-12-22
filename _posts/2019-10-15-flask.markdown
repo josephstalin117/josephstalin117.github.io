@@ -2,7 +2,9 @@
 layout: post
 title:  "flask"
 date:   2019-10-15 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Flask]
+description: "设置 Flask 应用环境变量并启动开发服务。"
 ---
 
 #### 运行

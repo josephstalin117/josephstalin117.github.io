@@ -2,7 +2,9 @@
 layout: post
 title:  "如何判断人的智商"
 date:   2023-4-13 20:35:35 +0800
-categories: command
+categories: essays
+tags: [认知, 思考]
+description: "小如讨论抽象概念、演绎推理与判断能力。"
 ---
 
 作者：小如

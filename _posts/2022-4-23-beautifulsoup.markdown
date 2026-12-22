@@ -2,7 +2,9 @@
 layout: post
 title:  "beautifulsoup"
 date:   2022-4-23 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, BeautifulSoup]
+description: "安装 Beautiful Soup 并从 HTML 文档中提取元素。"
 ---
 
 

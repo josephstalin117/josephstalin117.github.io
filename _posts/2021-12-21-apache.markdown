@@ -2,7 +2,9 @@
 layout: post
 title:  "apache"
 date:   2021-12-21 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Apache, 运维]
+description: "Apache 服务启动和站点配置管理笔记。"
 ---
 
 apache2服务器启动

@@ -2,7 +2,9 @@
 layout: post
 title:  "zotero"
 date:   2022-3-14 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Zotero, 论文]
+description: "Zotero 插件安装与文件同步设置备忘。"
 ---
 
 安装插件

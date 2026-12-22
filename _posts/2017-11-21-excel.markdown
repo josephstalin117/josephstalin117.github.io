@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "excle"
+title: "Excel VBA 跨表复制"
 date:   2017-11-21 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Excel, VBA]
+description: "用 Excel VBA 宏在工作表之间复制数据。"
 ---
 
 

@@ -2,7 +2,10 @@
 layout: post
 title:  "Gettysburg Address"
 date:   2017-08-14 16:35:35 +0800
-categories: essay
+categories: essays
+tags: [历史, 英语]
+description: "Abraham Lincoln’s Gettysburg Address in English."
+lang: en
 ---
 
 Four score and seven years ago our fathers brought forth on this continent, a new nation, conceived in Liberty, and dedicated to the proposition that all men are created equal.  

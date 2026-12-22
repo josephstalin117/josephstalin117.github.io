@@ -2,7 +2,9 @@
 layout: post
 title:  "非谓语动词"
 date:   2020-11-11 20:35:35 +0800
-categories: command
+categories: essays
+tags: [英语, 语法]
+description: "从谓语和动词的关系理解非谓语动词及其用法。"
 ---
 
 郑天玑

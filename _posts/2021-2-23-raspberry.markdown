@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "respberry"
+title: "树莓派初始配置与 SSH"
 date:   2021-2-23 20:35:35 +0800
-categories: command
+categories: technology
+tags: [RaspberryPi, SSH]
+description: "树莓派启用 SSH 和初始配置的操作记录。"
 ---
 
 #### 安装ssh

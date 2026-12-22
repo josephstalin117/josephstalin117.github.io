@@ -2,7 +2,9 @@
 layout: post
 title:  "外国势力"
 date:   2025-1-12 20:35:35 +0800
-categories: command
+categories: essays
+tags: [政治, 社会]
+description: "围绕民族主义与外部力量的关系展开讨论。"
 ---
 
 

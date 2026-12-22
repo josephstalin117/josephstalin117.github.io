@@ -2,7 +2,9 @@
 layout: post
 title:  "英语语法"
 date:   2020-05-23 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [英语, 语法]
+description: "从语言逻辑梳理英语语法和句子结构。"
 ---
 
 英语逻辑语法要略

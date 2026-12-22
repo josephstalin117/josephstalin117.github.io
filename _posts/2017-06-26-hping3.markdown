@@ -2,7 +2,9 @@
 layout: post
 title:  "hping3"
 date:   2017-06-26 21:35:35 +0800
-categories: command
+categories: technology
+tags: [Linux, 网络]
+description: "hping3 命令行参数与帮助信息笔记。"
 ---
 
 #### hping3

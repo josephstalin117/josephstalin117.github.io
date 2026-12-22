@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "api"
+title: "面向资源的 API 设计"
 date:   2021-6-27 20:35:35 +0800
-categories: command
+categories: technology
+tags: [API, 架构]
+description: "面向资源的 API 设计思路与接口命名约定。"
 ---
 
 任何的API设计都遵循面向资源设计（Resource Oriented Design）,它包含如下三个关键概念：

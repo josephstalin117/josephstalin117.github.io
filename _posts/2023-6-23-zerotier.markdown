@@ -2,7 +2,9 @@
 layout: post
 title:  "zerotier"
 date:   2023-6-23 20:35:35 +0800
-categories: command
+categories: technology
+tags: [ZeroTier, 网络]
+description: "ZeroTier One 与 Moon 节点的安装配置笔记。"
 ---
 
 

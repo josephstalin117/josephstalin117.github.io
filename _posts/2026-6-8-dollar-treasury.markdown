@@ -2,7 +2,9 @@
 layout: post
 title:  "The Dollar Is Not the Treasury"
 date:   2026-6-8 20:35:35 +0800
-categories: command
+categories: research
+tags: [美元, 美债]
+description: "区分美元和美国国债的定价逻辑，讨论财政压力、离岸流动性与市场信号。"
 ---
 
 有些情况不太对劲。

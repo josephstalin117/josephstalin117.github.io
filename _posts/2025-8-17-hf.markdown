@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "hf"
+title: "高频交易入门：订单簿、报价与成交"
 date:   2025-8-17 20:35:35 +0800
-categories: command
+categories: research
+tags: [高频交易, 订单簿]
+description: "杨几安介绍订单簿中的报价与成交数据，以及 Maker 与 Taker 的区别。"
 ---
 
 作者：杨几安

@@ -2,7 +2,9 @@
 layout: post
 title:  "fastapi"
 date:   2024-10-31 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, FastAPI]
+description: "启动 FastAPI 开发服务与常用配置笔记。"
 ---
 
 # 启动fastapi

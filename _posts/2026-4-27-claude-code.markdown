@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "claude"
+title: "Claude Code 常用命令与上下文管理"
 date:   2026-4-27 20:35:35 +0800
-categories: command
+categories: technology
+tags: [AI, Claude]
+description: "Claude Code 常用命令速查，包含上下文管理等操作。"
 ---
 
 # Claude code 使用

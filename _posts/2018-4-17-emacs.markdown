@@ -2,7 +2,9 @@
 layout: post
 title:  "emacs"
 date:   2018-4-17 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Emacs, 编辑器]
+description: "记录 Emacs 中打开文件、保存、退出和编辑文本的快捷键。"
 ---
 #### 基本操作
 

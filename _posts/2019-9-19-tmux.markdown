@@ -2,7 +2,9 @@
 layout: post
 title:  "tmux"
 date:   2019-09-19 20:35:35 +0800
-categories: command
+categories: technology
+tags: [tmux, 终端]
+description: "安装 tmux 并管理终端会话、窗口与分屏。"
 ---
 
 tmux

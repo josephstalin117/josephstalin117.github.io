@@ -2,7 +2,9 @@
 layout: post
 title:  "tensorboard"
 date:   2021-12-17 20:35:35 +0800
-categories: command
+categories: technology
+tags: [PyTorch, TensorBoard]
+description: "通过 PyTorch 的 SummaryWriter 记录训练过程。"
 ---
 
 TensorBoard setup

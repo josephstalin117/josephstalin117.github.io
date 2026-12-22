@@ -2,7 +2,9 @@
 layout: post
 title:  "jetbrains"
 date:   2018-6-26 20:35:35 +0800
-categories: command
+categories: technology
+tags: [JetBrains, 编辑器]
+description: "JetBrains 编辑器中移动代码行等常用快捷键。"
 ---
 
 keymap

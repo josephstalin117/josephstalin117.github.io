@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "matplotlib"
+title: "Matplotlib 绘图与坐标轴设置"
 date:   2018-6-24 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Matplotlib]
+description: "用 Matplotlib 设置画布、坐标轴、刻度、图例与子图。"
 ---
 
 导入

@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "缺口"
+title: "价格缺口与流动性：如何理解缺口回补"
 date:   2026-8-10 20:35:35 +0800
-categories: command
+categories: research
+tags: [市场微观结构, 缺口]
+description: "以价格跳跃和成交空白为线索，讨论缺口回补与未回补时的流动性变化。"
 ---
 
 白起

@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "polars"
+title: "Polars 表达式与数据筛选"
 date:   2025-5-13 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Polars]
+description: "用 Polars 表达式选择列、排序并提取记录。"
 ---
 
 表达式

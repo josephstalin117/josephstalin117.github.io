@@ -2,7 +2,9 @@
 layout: post
 title:  "windows"
 date:   2018-9-21 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Windows, 系统]
+description: "Windows 自启动目录与常用系统设置备忘。"
 ---
 
 开机自启动文件目录

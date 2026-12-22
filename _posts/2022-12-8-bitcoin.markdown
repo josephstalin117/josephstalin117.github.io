@@ -2,7 +2,9 @@
 layout: post
 title:  "比特币难成真正货币"
 date:   2022-12-8 20:35:35 +0800
-categories: command
+categories: research
+tags: [比特币, 货币]
+description: "辉格从货币的用途讨论比特币价格波动与货币职能。"
 ---
 
 作者：辉格

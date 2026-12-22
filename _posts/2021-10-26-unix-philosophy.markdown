@@ -2,7 +2,9 @@
 layout: post
 title:  "无名师的Unix心传"
 date:   2021-10-25 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Unix, 编程]
+description: "通过无名师的故事讨论 Unix 编程传统与代码设计。"
 ---
 
 一、无名师与万行码  

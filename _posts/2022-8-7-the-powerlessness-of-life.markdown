@@ -2,7 +2,9 @@
 layout: post
 title:  "如何摆脱生活的无力感"
 date:   2022-8-7 20:35:35 +0800
-categories: command
+categories: essays
+tags: [生活, 思考]
+description: "培风客讨论生活中无力感的来源与应对方式。"
 ---
 
 作者： 培风客

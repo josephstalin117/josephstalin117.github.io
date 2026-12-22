@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "c"
+title: "C 与 C++ 编程笔记"
 date:   2018-5-25 20:35:35 +0800
-categories: command
+categories: technology
+tags: [C++, 编程]
+description: "C 与 C++ 编程笔记，收录 g++ 编译命令和示例程序。"
 ---
 
 g++编译

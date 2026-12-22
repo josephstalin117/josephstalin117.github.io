@@ -2,7 +2,9 @@
 layout: post
 title:  "学术英语"
 date:   2022-9-1 20:35:35 +0800
-categories: command
+categories: essays
+tags: [英语, 学术写作]
+description: "英文学术写作常用同义词、句式与表达替换。"
 ---
 
 # 同义词替换

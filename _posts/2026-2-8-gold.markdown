@@ -2,7 +2,9 @@
 layout: post
 title:  "黄金配置逻辑"
 date:   2026-2-8 20:35:35 +0800
-categories: command
+categories: research
+tags: [黄金, 资产配置]
+description: "本杰明乌萨奇讨论黄金在资产组合中的作用与配置逻辑。"
 ---
 
 

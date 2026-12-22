@@ -2,7 +2,9 @@
 layout: post
 title:  "CSVKIT"
 date:   2025-8-20 20:35:35 +0800
-categories: command
+categories: technology
+tags: [CSV, 数据处理]
+description: "使用 csvgrep 指定列并按条件筛选 CSV 记录。"
 ---
 
 筛选行： 使用`csvgrep`工具来过滤行。

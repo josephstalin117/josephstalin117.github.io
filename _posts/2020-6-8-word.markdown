@@ -2,7 +2,9 @@
 layout: post
 title:  "word"
 date:   2020-06-08 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Word, 排版]
+description: "在 Word 中插入公式、自动编号并设置交叉引用。"
 ---
 
 # 插入公式、公式编号及交叉引用

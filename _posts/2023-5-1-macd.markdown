@@ -2,7 +2,9 @@
 layout: post
 title:  "MACD"
 date:   2023-5-1 20:35:35 +0800
-categories: command
+categories: research
+tags: [MACD, 技术分析]
+description: "从移动平均线切入，梳理 MACD 指标的构成与含义。"
 ---
 
 作者：干货逻辑

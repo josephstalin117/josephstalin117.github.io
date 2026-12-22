@@ -2,7 +2,9 @@
 layout: post
 title:  "利润的来源"
 date:   2025-11-16 20:35:35 +0800
-categories: essay
+categories: research
+tags: [经济, 产业]
+description: "从竞争、产能过剩与垄断的关系讨论企业利润的来源。"
 ---
 
 垄断产生利润

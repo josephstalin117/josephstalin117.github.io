@@ -2,7 +2,9 @@
 layout: post
 title:  "manim"
 date:   2022-1-8 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Python, Manim]
+description: "使用 ManimGL 运行示例动画的命令记录。"
 ---
 
 运行动画

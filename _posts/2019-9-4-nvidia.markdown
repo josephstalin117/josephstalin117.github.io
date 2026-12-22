@@ -2,7 +2,9 @@
 layout: post
 title:  "nvidia"
 date:   2019-09-04 20:35:35 +0800
-categories: command
+categories: technology
+tags: [CUDA, NVIDIA]
+description: "记录 NVIDIA 驱动及 CUDA 安装前的环境准备。"
 ---
 
 安装cuda前关闭secure boot

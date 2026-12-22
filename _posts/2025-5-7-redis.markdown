@@ -2,7 +2,9 @@
 layout: post
 title:  "redis"
 date:   2025-5-7 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Redis, 数据库]
+description: "查看 Redis 服务端与客户端版本的命令。"
 ---
 
 查看服务器版本

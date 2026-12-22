@@ -2,7 +2,9 @@
 layout: post
 title:  "aria2"
 date:   2020-02-21 20:35:35 +0800
-categories: command
+categories: technology
+tags: [aria2, 终端]
+description: "用 aria2c 下载文件的命令行示例。"
 ---
 
 下载单个文件

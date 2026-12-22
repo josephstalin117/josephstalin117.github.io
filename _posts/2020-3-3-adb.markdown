@@ -2,7 +2,9 @@
 layout: post
 title:  "adb"
 date:   2020-03-03 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Android, ADB]
+description: "查看 ADB 版本、启动服务和管理 Android 设备的命令。"
 ---
 
 

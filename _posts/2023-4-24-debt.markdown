@@ -2,7 +2,9 @@
 layout: post
 title:  "一节当代债务史的解剖课程"
 date:   2023-4-24 20:35:35 +0800
-categories: command
+categories: research
+tags: [宏观, 债务]
+description: "王海滨从经济扩张过程梳理债务形成与积累的逻辑。"
 ---
 
 作者：王海滨

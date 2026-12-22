@@ -2,7 +2,9 @@
 layout: post
 title:  "java"
 date:   2018-7-29 20:35:35 +0800
-categories: command
+categories: technology
+tags: [Java, JDK]
+description: "JDK 安装、环境配置与 Java 开发笔记。"
 ---
 
 jdk安装

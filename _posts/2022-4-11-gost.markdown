@@ -2,7 +2,9 @@
 layout: post
 title:  "gost"
 date:   2022-4-11 20:35:35 +0800
-categories: command
+categories: technology
+tags: [网络, 工具]
+description: "gost 的端口转发配置笔记。"
 ---
 
 #### 端口转发

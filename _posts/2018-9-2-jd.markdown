@@ -2,7 +2,9 @@
 layout: post
 title:  "jd"
 date:   2018-9-2 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [社会, 媒体]
+description: "钟晓迪讨论网络舆论与公共事件中的群体反应。"
 ---
 
 作者：钟晓迪

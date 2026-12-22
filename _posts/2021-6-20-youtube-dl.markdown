@@ -2,7 +2,9 @@
 layout: post
 title:  "youtube-dl"
 date:   2021-6-20 20:35:35 +0800
-categories: command
+categories: technology
+tags: [youtube-dl, 终端]
+description: "youtube-dl 命令行选项与使用记录。"
 ---
 
 # youtube-dl

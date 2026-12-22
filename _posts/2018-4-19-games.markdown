@@ -2,7 +2,9 @@
 layout: post
 title:  "games"
 date:   2018-4-19 20:35:35 +0800
-categories: essay
+categories: essays
+tags: [人生, 思考]
+description: "以游戏规则和通关条件为喻，讨论如何面对困难。"
 ---
 
 这是个游戏  

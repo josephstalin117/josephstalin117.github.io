@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "01knapsack"
+title: "如何用 0-1 背包算法选择发票组合"
 date:   2019-11-2 20:35:35 +0800
-categories: command
+categories: technology
+tags: [算法, 动态规划]
+description: "如何挑选发票，使总金额尽量接近目标值？用 0-1 背包问题建模。"
 ---
 
 问题定义：有若干张发票，想凑够50000元，求用那几张凑可以最大逼近50000元。

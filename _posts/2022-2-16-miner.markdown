@@ -2,7 +2,9 @@
 layout: post
 title:  "miner"
 date:   2022-2-16 20:35:35 +0800
-categories: command
+categories: technology
+tags: [GPU, 工具]
+description: "NBMiner 命令行参数记录。"
 ---
 
 NBMiner

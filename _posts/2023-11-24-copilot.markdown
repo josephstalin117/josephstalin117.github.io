@@ -1,8 +1,10 @@
 ---
 layout: post
-title:  "如何使用copilot"
+title: "如何使用 GitHub Copilot 辅助编程"
 date:   2023-11-24 20:35:35 +0800
-categories: command
+categories: technology
+tags: [AI, 编程]
+description: "Kai 分享在日常开发中使用 GitHub Copilot 的经验。"
 ---
 
 
